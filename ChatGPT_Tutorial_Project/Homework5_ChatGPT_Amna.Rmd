@@ -244,8 +244,7 @@ For current information about how OpenAI handles data, consult its [Data Control
 
 ## GitHub repository
 
-Repository URL: **[Paste your public GitHub repository URL here after creating it.]**
-
+Repository URL: <https://github.com/aaleem476-create/ChatGPT_Tutorial_project.git>
 # Question 4. Apply It to Your Own Work
 
 ## 1. The Task
